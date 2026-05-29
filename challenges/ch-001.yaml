@@ -1,0 +1,27 @@
+id: ch-001
+chapter: 1
+title: "Find Your Footing"
+xp: 50
+bonus_xp: 20
+story: >
+  The burrow is dark and dusty. Bash sniffs cautiously.
+  Something was here. Files were moved. A hidden one left behind as a taunt.
+  "Let's see what we're dealing with," Bash mutters.
+prompt: "List ALL files in the current directory, including hidden ones."
+hints:
+  - "Try passing a flag to ls"
+  - "The flag you want is -a"
+setup:
+  files:
+    - path: ".daemon_trace"
+      content: "daemon_overlord was here"
+    - path: "burrow_map.txt"
+      content: "Home directory layout"
+    - path: "acorns.txt"
+      content: "Emergency acorn stash"
+validation:
+  stdout_contains:
+    - ".daemon_trace"
+    - "burrow_map.txt"
+    - "acorns.txt"
+reveal: "There it is — .daemon_trace. The daemon_overlord left its mark."

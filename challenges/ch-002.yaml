@@ -1,0 +1,18 @@
+id: ch-002
+chapter: 1
+title: "Where Are We?"
+xp: 40
+bonus_xp: 15
+story: >
+  Bash pauses mid-scramble. The tunnels all look the same.
+  "I need to know exactly where I am," Bash says, ears flattening.
+prompt: "Print the full path of the current working directory."
+hints:
+  - "There's a command whose name literally stands for 'print working directory'"
+  - "The command is pwd"
+setup:
+  files: []
+validation:
+  exit_code: 0
+  stdout_matches:
+    - "^/"

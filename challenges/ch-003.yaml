@@ -1,0 +1,18 @@
+id: ch-003
+chapter: 1
+title: "Build a Safe Room"
+xp: 60
+bonus_xp: 25
+story: >
+  The daemon_overlord has been deleting directories at random.
+  Bash needs a safe place to store recovered files.
+  "I'll make one myself," Bash declares.
+prompt: "Create a directory called 'safe_room' inside the current directory."
+hints:
+  - "You need a command that makes directories"
+  - "The command is mkdir"
+setup:
+  files: []
+validation:
+  files_exist:
+    - "safe_room"
